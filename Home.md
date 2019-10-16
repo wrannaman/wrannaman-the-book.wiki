@@ -4,5 +4,5 @@
 
 ## Table of Contents 
 
-* Scratch
+* [Scratch/Worksheet/Notes](https://github.com/wrannaman/wrannaman/wiki/Scratch)
 
